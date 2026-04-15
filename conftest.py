@@ -2,7 +2,6 @@ import pytest
 import requests
 from helpers import generate_random_string
 from urls import Urls
-import data
 
 @pytest.fixture(scope='function')
 def delete_user():
